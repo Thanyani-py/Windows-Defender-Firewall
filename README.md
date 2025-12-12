@@ -1,2 +1,2 @@
 # Windows-Defender-Firewall
-I reviewed Windows Defender Firewall’s Inbound Rules to identify the rule blocking SSH traffic on port 22, then located the corresponding rule that allows SSH from a specific IP address. Both rules were easily identifiable within the Advanced Settings panel.
+In this task, I explored the Windows Defender Firewall to identify rules related to SSH traffic. By navigating to Advanced Settings and reviewing the Inbound Rules, I located the rule that blocks all incoming traffic on port 22 (SSH). Directly beneath it, I also found the rule allowing SSH access—distinguishable by its specified source IP address—confirming controlled, restricted SSH connectivity.
